@@ -1,0 +1,40 @@
+# Git
+.git
+.gitignore
+
+# Node
+node_modules
+.pnpm-store
+.next
+turbo
+dist
+build
+
+# Python
+venv
+__pycache__
+*.pyc
+.pytest_cache
+
+# Env
+.env
+.env.local
+
+# Logs
+*.log
+
+# Mac
+.DS_Store
+
+# Dashboard
+apps/dashboard/node_modules
+apps/dashboard/.next
+
+# API
+apps/api/venv
+
+# Worker
+apps/worker/venv
+
+# Coverage
+coverage
